@@ -8,7 +8,7 @@ Click "New Application" and give your application a name.
 Configure OAuth2 settings:
 <br><br>
 Go to "OAuth2" in the menu on the left.
-Under "Redirects" add the URL you want Discord to redirect to after successful authentication. This URL must match your actual callback 
+Under "Redirects" add the URL you want Discord to redirect to after successful authentication. <br>This URL must match your actual callback 
 URL, e.g. https://your-website.com/app/features/user/xucp_signin_callback.
 Copy Client ID and Client Secret:
 <br><br>
