@@ -1,4 +1,4 @@
-## This is a guide for Debian 11 or Debian 12!
+## This is a guide for Debian 11 & Debian 12!
 
 Log in to Putty and connect to your server!
 
